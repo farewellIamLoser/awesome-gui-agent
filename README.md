@@ -1,6 +1,7 @@
 <div align="center">
   <h1>Awesome GUI Agent</h1>
   <p>A curated collection of papers, benchmarks and resources for <b>GUI Agents</b> &amp; <b>Computer-Use Agents</b></p>
+  <p><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
   <p>
     <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   </p>
@@ -29,6 +30,7 @@
 <details>
 <summary><strong>:loudspeaker: Latest Updates</strong></summary>
 
+- 2026.11 · Added a Simplified Chinese version: [README.zh-CN.md](README.zh-CN.md)
 - 2026.11 · Added a Mermaid **mind map** to every category (surveys, models, grounding, frameworks, world models, RL, data, safety, backdoors and benchmarks)
 - 2026.11 · **2026 update** (+260 papers): 2026 work added to every GUI-agent topic (surveys, native models, grounding, frameworks, world models, RL, data & environments, safety and all benchmark tracks), covering ICLR / CVPR / ICML / ACL / ECCV / NeurIPS / EMNLP 2026 and 2026 arXiv preprints. World Models, Data and Safety now have year blocks
 - 2026.11 · New section **Backdoor Attacks & Defenses** (214 papers): GUI-agent backdoors, data-free implantation, label-only poisoning, state-triggered backdoors, detection & benchmarks, plus embodied/VLA, LVLM and CLIP backdoors

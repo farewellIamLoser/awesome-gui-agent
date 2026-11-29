@@ -8,6 +8,7 @@ Thanks for helping improve **Awesome GUI Agent**! Missing papers, broken links a
 2. Put the paper in the matching section (Native Models / GUI Grounding / Agent Frameworks / World Models / RL / Data Synthesis / Safety / Benchmarks).
 3. Within a section, use the right year block (publication year, or arXiv year for preprints) and keep the order **venue first, newest first**.
 4. Use the formats below.
+5. If you can, add the same row to the Simplified Chinese list `README.zh-CN.md` (same position; titles, authors and venues stay in English, only the platform tag and the Key Idea text are translated). Otherwise a maintainer will sync it.
 
 ### Paper row (method sections)
 
