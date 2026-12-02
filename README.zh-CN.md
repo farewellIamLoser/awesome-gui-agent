@@ -9,7 +9,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-gui-agent/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-gui-agent?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-gui-agent/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-gui-agent?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-gui-agent/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-639-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-821-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -22,7 +22,7 @@
 >
 > 📌 标题后的行内标签（如 `移动端`）表示主要平台；灰色徽章（如 <sub>![ScreenSpot](https://img.shields.io/badge/ScreenSpot-grey)</sub>）表示该论文提出的数据集 / 基准。不带链接的 **代码** 表示代码尚未开源（或我们还没找到）。**项目主页** 指向项目页面，**数据** 指向数据集发布页。论文标题、作者和会议名保留英文，方便检索。
 >
-> 🗓️ 2026 年更新中新增论文的会议信息取自作者的 arXiv 备注（核对日期 2026-11-28）；尚未被录用的工作以及 workshop 论文均标注为 arXiv。
+> 🗓️ 2026 年更新中新增论文的会议信息取自作者的 arXiv 备注（核对日期 2026-11-28）；尚未被录用的工作以及 workshop 论文均标注为 arXiv。2026.12 新会议补充中加入的论文直接取自官方论文集或录用列表（核对日期 2026-12-02）。
 >
 > 🔄 持续更新。有遗漏的论文？欢迎提交 issue 或 PR（见 [CONTRIBUTING.md](CONTRIBUTING.md)）。
 
@@ -30,6 +30,7 @@
 <details>
 <summary><strong>:loudspeaker: 最新动态</strong></summary>
 
+- 2026.12 · **新会议论文补充**（新增 182 篇）：从 NeurIPS 2026、ICML 2026、ECCV 2026、COLM 2026、ACL 2026、EMNLP 2026、IJCAI 2026、USENIX Security 2026 与 WACV 2027 的官方论文集 / 录用列表中补充 133 篇 GUI 智能体论文和 49 篇后门论文
 - 2026.11 · 为 54 篇论文补充代码 / 项目主页链接（来自 arXiv 作者注和 Hugging Face 论文页，逐个核验可访问）
 - 2026.11 · 新增简体中文版（本页），与 [English](README.md) 版内容一一对应
 - 2026.11 · 为每个类别新增 Mermaid **思维导图**（综述、模型、定位、框架、世界模型、强化学习、数据、安全、后门与基准）

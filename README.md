@@ -9,7 +9,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-gui-agent/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-gui-agent?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-gui-agent/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-gui-agent?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-gui-agent/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-639-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-821-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -22,7 +22,7 @@
 >
 > 📌 An inline tag after a title, e.g. `Mobile`, marks the main platform. A grey badge, e.g. <sub>![ScreenSpot](https://img.shields.io/badge/ScreenSpot-grey)</sub>, names the dataset/benchmark that paper introduces. A plain **Code** without a link means the code has not been released (or we have not found it). **Project** links a project page, **Data** a dataset release.
 >
-> 🗓️ For papers added in the 2026 update, the venue follows the authors' arXiv comment (checked 2026-11-28); work without an accepted venue is listed as arXiv, and workshop papers are listed as arXiv.
+> 🗓️ For papers added in the 2026 update, the venue follows the authors' arXiv comment (checked 2026-11-28); work without an accepted venue is listed as arXiv, and workshop papers are listed as arXiv. Papers added in the 2026.12 new-venue update come directly from the official proceedings or accepted-paper lists (checked 2026-12-02).
 >
 > 🔄 Updated regularly. Missing a paper? Open an issue or PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
@@ -30,6 +30,7 @@
 <details>
 <summary><strong>:loudspeaker: Latest Updates</strong></summary>
 
+- 2026.12 · **New-venue update** (+182 papers): 133 GUI-agent and 49 backdoor papers from the official proceedings / accepted-paper lists of NeurIPS 2026, ICML 2026, ECCV 2026, COLM 2026, ACL 2026, EMNLP 2026, IJCAI 2026, USENIX Security 2026 and WACV 2027
 - 2026.11 · Code / project links added for 54 more papers (from arXiv author comments and Hugging Face paper pages, each link checked)
 - 2026.11 · Added a Simplified Chinese version: [README.zh-CN.md](README.zh-CN.md)
 - 2026.11 · Added a Mermaid **mind map** to every category (surveys, models, grounding, frameworks, world models, RL, data, safety, backdoors and benchmarks)
